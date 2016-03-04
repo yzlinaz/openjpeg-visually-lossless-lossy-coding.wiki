@@ -1,0 +1,6 @@
+VT1(visually lossless)
+![m-0882a3-3 tif_vt1_3thres jp2 tif](https://cloud.githubusercontent.com/assets/17624102/13518203/a4b42a4e-e188-11e5-87f3-87884adecef6.png)
+VT2(visually lossy)
+![m-0882a3-3 tif_vt2_3thres jp2 tif](https://cloud.githubusercontent.com/assets/17624102/13518201/a4b21902-e188-11e5-94a2-9a42969382d0.png)
+VT3(visually lossy)
+![m-0882a3-3 tif_vt4_3thres jp2 tif](https://cloud.githubusercontent.com/assets/17624102/13518202/a4b37702-e188-11e5-9de9-05e1f0a78a87.png)
