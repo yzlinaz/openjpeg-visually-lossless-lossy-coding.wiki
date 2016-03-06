@@ -1,8 +1,9 @@
+Original Image
+![monarch bmp](https://cloud.githubusercontent.com/assets/17624102/13551503/920c7730-e2f9-11e5-87fc-5a74391a3a8b.png)
+
 VT1(visually lossless)
-![m-0882a3-3 tif_vt1_3thres jp2 tif](https://cloud.githubusercontent.com/assets/17624102/13518203/a4b42a4e-e188-11e5-87f3-87884adecef6.png)
-VT2(visually lossy)
-![m-0882a3-3 tif_vt2_3thres jp2 tif](https://cloud.githubusercontent.com/assets/17624102/13518201/a4b21902-e188-11e5-94a2-9a42969382d0.png)
-VT3(visually lossy)
-![m-0882a3-3 tif_vt4_3thres jp2 tif](https://cloud.githubusercontent.com/assets/17624102/13518202/a4b37702-e188-11e5-9de9-05e1f0a78a87.png)
-VT4(visually lossy)
-![m-0882a3-3 tif_vt4_fix jp2 tif](https://cloud.githubusercontent.com/assets/17624102/13518290/539723d6-e189-11e5-91fd-7647656b05ea.png)
+![monarch bmp_vt1 jp2 bmp](https://cloud.githubusercontent.com/assets/17624102/13551491/1285b06c-e2f9-11e5-99af-1f7c0ff8b327.png)
+VT2(visually lossless)
+![monarch bmp_vt2 jp2 bmp](https://cloud.githubusercontent.com/assets/17624102/13551490/1280edac-e2f9-11e5-8f7e-403dc7a35797.png)
+VT3(visually lossless)
+![monarch bmp_vt3 jp2 bmp](https://cloud.githubusercontent.com/assets/17624102/13551492/12ced274-e2f9-11e5-8bf4-8bc95c2553c6.png)
