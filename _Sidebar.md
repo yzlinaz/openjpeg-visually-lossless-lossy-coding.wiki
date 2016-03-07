@@ -2,5 +2,5 @@
  
 1. [Installation ](https://github.com/yzlinaz/openjpeg-visually-lossless-lossy-coding/wiki/Installation)
 2. Documentation
-  * [Usage](https://github.com/yzlinaz/openjpeg-visually-lossless-lossy-coding/wiki/Usage)
+* [Usage](https://github.com/yzlinaz/openjpeg-visually-lossless-lossy-coding/wiki/Usage)
 3. Roadmap
