@@ -10,7 +10,7 @@ opj_compress ...
 ```
 -v <file>
 ```
- This flag turns on the visual coding. The additional arguments is a file that contains coding parameters for desired JND(just-noticeable difference) level. The parameter file is organized as 
+ This flag turns on the visual coding. Note that this flag implies `-I` flag(irreversible transform) and overwrite `-r -q` The additional arguments is a file that contains coding parameters for desired JND(just-noticeable difference) level. The parameter file is organized as 
 > JND coding File Formatting
 > ```
 -stepsize
@@ -25,3 +25,6 @@ opj_compress ...
 130.98649,130.98649,130.99693,2.09309,2.09309,130.99723,1.20292,1.20292,1.61979,0.94640,0.94640,1.16637,0.60452,0.60452,0.76749,0.66981
 ```
 >All the stepsize and linear model parameter are organized Y;Cb;Cr, and within each component, is orgnized as HH1,HL1,LH1,HH2,HL2,LH2,....,HH5,HL5,LH5,LL5(currently only supports 6-level DWT transformation). 
+
+
+### Example
