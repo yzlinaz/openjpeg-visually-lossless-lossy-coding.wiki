@@ -28,3 +28,9 @@ opj_compress ...
 
 
 ### Example
+```
+opj_compress -i input.bmp -o output.jp2 -v vt1_parameters 
+```
+
+
+
