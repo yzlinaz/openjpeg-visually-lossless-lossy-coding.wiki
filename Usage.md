@@ -10,7 +10,7 @@ opj_compress ...
 ```
 -v <file>
 ```
- This flag turns on the visual coding. Note that this flag implies `-I` flag(irreversible transform) and overwrite `-r -q` The additional arguments is a file that contains coding parameters for desired JND(just-noticeable difference) level. The parameter file is organized as 
+ This flag turns on the visual coding. Note that this flag implies `-I` flag(irreversible transform) and overwrite `-r -q` which targets certain bit rate or PSNR. The additional arguments is a file that contains coding parameters for desired JND(just-noticeable difference) level. The parameter file is organized as 
 > JND coding File Formatting
 > ```
 -stepsize
